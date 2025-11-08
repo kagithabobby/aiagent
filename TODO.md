@@ -1,0 +1,5 @@
+- [x] Update requirements.txt to include FastAPI, Uvicorn, python-multipart
+- [x] Rewrite app.py to use FastAPI instead of Streamlit
+- [x] Update README.md for running FastAPI server
+- [x] Install dependencies
+- [x] Test the FastAPI endpoint
